@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Statues - size</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<section class="py-3 text-left bg-light border-bottom">
+    <div class="container">
+        <h4 class="fw-bold text-maroon">Tirukkural Store</h4> 
+    </div>
+</section>
+
+<!--Product Heading-->
+<div class="container mt-3">
+    <h4 class="fw-bold text-muted mb-3"> Statues</h4>
+</div>
+
+<div class="container py-2">
+    
+
+    <div class="row g-4">
+
+
+        <!-- Left SIDE -->
+        <div class="col-lg-6">
+
+            <div class="preview-card text-center">
+
+                <img id="mainImage" src="Status Images/T S1.jpg" class="main-preview mb-3">
+
+                <div class="d-flex justify-content-center gap-3">
+
+                    <img src="Status Images/T S1.jpg" class="thumb" onclick="changeImage(this)">
+                    <img src="Status Images/T S2.jpg" class="thumb" onclick="changeImage(this)">
+                    <img src="Status Images/T S3.jpg" class="thumb" onclick="changeImage(this)">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Right SIDE -->
+        <div class="col-lg-6">
+
+
+            <div class="row g-3">
+
+                <h4 class="fw-bold text-muted mb-2">Choose Statues Size</h4>
+
+                <div class="col-md-4 col-12">
+                    <div class="size-card active text-center" onclick="selectSize(this)">
+                        <h6><strong>Small</strong></h6>
+                        <div class="dimension">Length : 1 ft</div>
+                        <div class="dimension">Breadth : 0.5 ft</div>
+                        <div class="dimension">Height : 2 ft</div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-12">
+                    <div class="size-card text-center" onclick="selectSize(this)">
+                        <h6><strong>Medium</strong></h6>
+                        <div class="dimension">Length : 2 ft</div>
+                        <div class="dimension">Breadth : 1 ft</div>
+                        <div class="dimension">Height : 4 ft</div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-12">
+                    <div class="size-card text-center" onclick="selectSize(this)">
+                        <h6><strong>Large</strong></h6>
+                        <div class="dimension">Length : 3 ft</div>
+                        <div class="dimension">Breadth : 1.5 ft</div>
+                        <div class="dimension">Height : 6 ft</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Description -->
+            <div class="mt-4">
+                <h4><label class="form-label">Description</label></h4>
+                <p class="text-muted" style="text-align: justify;">The Thiruvalluvar Statue is a timeless tribute to the legendary Tamil poet and philosopher Thiruvalluvar, the author of the revered Thirukkural. Crafted with fine attention to detail, this statue reflects wisdom, dignity, and cultural pride. Every curve and expression is carefully sculpted to symbolize knowledge, moral strength, and spiritual depth, making it not just a decorative piece but a powerful representation of Tamil heritage and ethical living.</p>
+                <p class="text-muted" style="text-align: justify;">Designed for homes, institutions, temples, and cultural centers, the statue stands as an inspiring presence that reminds us of the eternal values of Aram (virtue), Porul (wealth), and Inbam (love). Available in multiple sizes with precise dimensions, it can be customized to suit your space and preference. Whether placed in a personal study or a public space, this Thiruvalluvar statue brings grace, inspiration, and a profound sense of tradition wherever it is installed.</p>
+                <p class="text-maroon text-center">Where virtue stands, humanity rises;<br>
+                    Where wisdom speaks, generations awaken.</p>
+            </div>
+
+            <!-- Enquiry Button -->
+            <div class="text-left mt-3">
+                <button class="enquiry-btn">Enquiry Now</button>
+            </div>
+
+        </div>
+
+        
+
+    </div>
+
+    
+
+</div>
+
+<!-- Footer -->
+<footer class="text-center py-3 bg-light border-top mt-3">
+    <small>© 2026 Tirukkural Store. All Rights Reserved.</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

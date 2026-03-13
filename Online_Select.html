@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online class - select</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<section class="py-3 text-left bg-light border-bottom">
+    <div class="container">
+        <h4 class="fw-bold text-maroon">Tirukkural Store</h4> 
+    </div>
+</section>
+
+<!--Product Heading-->
+<div class="container mt-4">
+    <h4 class="fw-bold text-muted mb-2">Classes</h4>
+</div>
+
+<div class="container py-2">
+    
+
+    <div class="row g-4">
+
+
+        <!-- Left SIDE -->
+        <div class="col-lg-6">
+
+            <div class="preview-card text-center">
+
+                <img id="mainImage" src="Classes-Images/Onl 1.jpg" class="main-preview mb-3">
+
+                <div class="d-flex justify-content-center gap-3">
+
+                    <img src="Classes-Images/Onl 1.jpg" class="thumb" onclick="changeImage(this)">
+                    <img src="Classes-Images/Onl 2.jpg" class="thumb" onclick="changeImage(this)">
+                    <img src="Classes-Images/Onl 3.jpg" class="thumb" onclick="changeImage(this)">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Right SIDE -->
+        <div class="col-lg-6">
+
+
+            <div class="row g-3">
+
+                <h4 class="fw-bold text-muted">Class Divisions</h4>
+
+                <span class="container" style="text-size-adjust: 10px;">
+                    <div class="container py-4">
+
+                    
+                        <div class="selection-group">
+                            <button class="select-btn active" onclick="selectBtn(this)">
+                                Level 1 – Aram (Chapters 1–38)
+                            </button>
+                        
+
+                        
+                            <button class="select-btn" onclick="selectBtn(this)">
+                                Level 2 – Porul (Chapters 39–108)
+                            </button>
+                        
+
+                        
+                            <button class="select-btn" onclick="selectBtn(this)">
+                                Level 3 – Inbam (Chapters 109–133)
+                            </button>
+                            
+                        </div>
+                    </div>
+                </span>
+            </div>
+
+            
+
+            <!-- Description -->
+            <div class="mt-2">
+                
+                
+                <h4><label class="form-label text-muted">Description</label></h4>
+                <p class="text-muted" style="text-align: justify;">Thirukkural Online Contents bring the timeless wisdom of the sacred Thirukkural into the digital era, making its profound teachings accessible to readers across the world at any time. Through thoughtfully structured sections, searchable couplets, detailed explanations, and categorized chapters under Aram, Porul, and Inbam, the online platform transforms an ancient literary treasure into a seamless modern learning experience. It allows students, scholars, and Tamil enthusiasts to explore each kural with clarity, contextual meaning, and practical relevance in today’s fast-paced society.</p>
+                <p class="text-muted" style="text-align: justify;">By presenting the teachings of Thiruvalluvar through an interactive and user-friendly interface, Thirukkural Online Contents ensure that tradition and technology walk hand in hand. Features such as explanation sections (mk), multilingual translations, keyword search, and responsive design for mobile and desktop devices make it easier than ever to connect with this universal guide to life. In a world driven by digital innovation, this platform safeguards the moral compass of humanity while honoring the cultural pride of Tamil heritage.</p>
+                <p class="text-maroon text-center">“Ancient wisdom, now at your fingertips<br>
+                    every kural, a guiding light for modern life.”
+                    </p>
+            </div>
+
+            <!-- Enquiry Button -->
+            <div class="text-left mt-1">
+                <button class="enquiry-btn">Enquiry Now</button>
+            </div>
+
+        </div>   
+
+    </div>   
+
+</div>
+
+<!-- Footer -->
+<footer class="text-center py-3 bg-light border-top mt-3">
+    <small>© 2026 Tirukkural Store. All Rights Reserved.</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
